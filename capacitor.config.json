@@ -1,0 +1,9 @@
+{
+  "appId": "id.tokokopi.jokotole",
+  "appName": "Toko Kopi Jokotole",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}

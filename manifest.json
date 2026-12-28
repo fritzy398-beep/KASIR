@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Toko Kopi Jokotole \u2014 Menu & Kasir",
+  "short_name": "Kopi Jokotole",
+  "description": "Aplikasi Menu Digital, Kasir POS, Printer Thermal Bluetooth, dan Laporan Shift 1 & 2 Toko Kopi Jokotole (Since 2019).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF8F3",
+  "theme_color": "#1C4532",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
